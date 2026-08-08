@@ -17,8 +17,8 @@ Instead of utilizing external web frameworks, this system was engineered from sc
 ### Core Backend & Algorithms
 The heavy lifting of the application focuses on creating a **HashMap** of campus locations, utilizing them to create a graph that is then iterated over to find the shortest path using Dijkstra's Shortest Path Algorithm.
 * **Spatial Graph Structure:** Campus landmarks (nodes) and adjacent locations (edges) are represented in Java using an adjacency list graph model.
-* **Constant-Time Destination Lookup:** Leverages Java Hashtable Maps to map human-readable locations (ex. "Bascom Hall") to graph nodes in constant `$O(1)$` time.
-* **Optimized Shortest Path Routing:** Implements **Dijkstra's Algorithm** to calculate a singular shortest path across campus locations given a start and end location, returning a list of nodes on the path and the total cost. The traversal is optimized using a **Priority Queue (Min-Heap)** as an additional data structure, allowing the engine to extract the next closest unvisited intersection node in `$O(\log n)$` time.
+* **Constant-Time Destination Lookup:** Leverages Java Hashtable Maps to map human-readable locations (ex. "Bascom Hall") to graph nodes in constant `O(1)` time.
+* **Optimized Shortest Path Routing:** Implements **Dijkstra's Algorithm** to calculate a singular shortest path across campus locations given a start and end location, returning a list of nodes on the path and the total cost. The traversal is optimized using a **Priority Queue (Min-Heap)** as an additional data structure, allowing the engine to extract the next closest unvisited intersection node in `O(log n)` time.
 
 ### Frontend & Environment
 During development, testing, and evaluation, the application utilized a client-to-server web architecture hosted temporarily within the University of Wisconsin-Madison infrastructure.
